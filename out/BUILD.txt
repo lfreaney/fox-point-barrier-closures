@@ -1,0 +1,24 @@
+rows (predicted high waters 2010-2025): 11,324
+closed_flood_control = 1: 115  | closed_waterfire = 1: 59
+FC closures logged without times (day-level label): 2 ['2023-12-11', '2023-12-18']
+FC closures in log with times: 112; matched to at least one high water within +/-3h: 112
+missing share per column:
+hw_time_utc                   0.000
+pred_hw_ft                    0.000
+month                         0.000
+hour_local                    0.000
+obs_ft_t0                     0.009
+pred_ft_t0                    0.000
+surge_ft_t0                   0.009
+surge_ft_t0_minus6h           0.009
+surge_max_ft_prev24h          0.009
+wind_speed_kn_t0              0.010
+wind_dir_deg_t0               0.010
+wind_gust_kn_t0               0.010
+wind_speed_mean_kn_prev6h     0.006
+pressure_mb_t0                0.014
+pressure_change_mb_prev12h    0.019
+obs_peak_ft                   0.009
+closed_flood_control          0.000
+closed_waterfire              0.000
+label_note                    0.000
